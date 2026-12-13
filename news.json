@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T22:16:46.386214Z",
-  "count": 24,
+  "generated_at": "2026-12-13T21:44:35.801979Z",
+  "count": 23,
   "categories": [
     "Mercado",
     "Hipotecas",
@@ -9,6 +9,150 @@
     "Normativa"
   ],
   "articles": [
+    {
+      "id": "130516c0a7577c14",
+      "title": "Hacienda te devuelve dinero por amueblar el piso de alquiler, pero con esta letra pequeña",
+      "summary": "Actualidad sobre normativa publicada por El Periódico de Aragón. Consulta la noticia completa para conocer todos los detalles.",
+      "source": "El Periódico de Aragón",
+      "category": "Normativa",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZGJ6R0pxTFVIQk1ERDh0SGVwUHVzbUNOV0tRWU5ZeVZDWjBIZnl0dklTMXp2X2h6X0FubDRucHhZaDZmeEs0aW9hZ0VTeDV2OTZrdGJrZTVwdTNES1RHTXlPaGtULWFqMmlQMEN0Mjh5VUx3dW9Pb2dianM3UmhRaGFpNjZKZXFyRDBnenhIS1hxZ2VvRkxTaXpWaEoxOFVXQk1ST0NjdnRUR2E4R3VMSVhR0gG3AUFVX3lxTFBLR0hsaGVUNUtYOV81Rk41UE8ya2ZWRjVZakhpV1NtUWdMUjVyVzMtU3JvSl9DR2REQXA4QWR5eWFnTUhzcllrWVVGZENUaVpibUJaZGZHVU1NNjkyVjZXdlZXRGk2S0tHel9lVHZtSENReXFSQktVN3RScXBzQWQ2QVFvMVh6TXVtM0trY0JhRWJYWHNfeWZBc3BjQlAzYjVISXdoS1pWY1RhdUQxQjJsVWc4MnRMVQ?oc=5",
+      "image_url": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1400&q=80",
+      "published_at": "2026-12-13T15:00:20Z",
+      "published_date": "2026-12-13",
+      "featured": true
+    },
+    {
+      "id": "35db6920f3255e7d",
+      "title": "España recupera la deducción estatal por alquiler de vivienda",
+      "summary": "Actualidad sobre mercado publicada por BeritaJejaring.co.id. Consulta la noticia completa para conocer todos los detalles.",
+      "source": "BeritaJejaring.co.id",
+      "category": "Mercado",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kQ1J6Nk4wTmZGVFhnekxuWXB3OXdnUVJSRXpsT2V0Zzl4SDB5MXYyU01FWkt0b01nOHRwU1lsLW9BV01DT0pYYUhWQWhLVkI2T3U1NUdPbkd2VVVqTGpoSkZhUmZGZmpGdFhvZDJzcXNhUk0zYXc?oc=5",
+      "image_url": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1400&q=80",
+      "published_at": "2026-12-13T12:58:03Z",
+      "published_date": "2026-12-13",
+      "featured": false
+    },
+    {
+      "id": "344ed6e641221642",
+      "title": "Ayudas de hasta 21.400 euros a los propietarios que quieran reformar el baño o la cocina",
+      "summary": "Actualidad sobre reformas publicada por El Blog Salmón. Consulta la noticia completa para conocer todos los detalles.",
+      "source": "El Blog Salmón",
+      "category": "Reformas",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaHZSWVc1WXdMTlVsU3laMWlNeFE1cmQzVFdfOXcwQkFaNUJ4UjFxbl9Jc1lHRlBuMEtxNDB3SjRtNERaVUFJbG9uU0pES0FFU3ZjMHpLYWpZa2cxT01LVkhiUzQ4OEZXS290Xy0wVGJaSVRjVzdLdG5CakV5dWtvandwMnJ3YWNObW5rTDU1UTllZXVYX3Q3VDNDc2hya1NWYVBHX054MnrSAa4BQVVfeXFMUDNMUUtCeGNmZWNldHVRRkFybXJSbVB0amVRNzBFYVV3ZVFUb1FYdWJWeU9SQzhSdHpZNDhSSl9haW4tcWY1TDZFdU51bGtVOWdNbXRRcEJEcnBkS0F4dVg1VzVBOEpfX1l5dzlJd0J4amd2TEE3S1FMeHpTZ0JGMnRxLTl4U0tUd1BWM2FjSFA5b19HM0tkaDhDMHNTT3VaU2FYSHlHeWRWUHpVd013?oc=5",
+      "image_url": "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1400&q=80",
+      "published_at": "2026-12-13T08:31:22Z",
+      "published_date": "2026-12-13",
+      "featured": false
+    },
+    {
+      "id": "59e71990747c317f",
+      "title": "Joan Pascual, fontanero: \"Si haces una reforma y tu baño huele, muchas veces el problema no es del reformista\"",
+      "summary": "Actualidad sobre reformas publicada por Vozpopuli. Consulta la noticia completa para conocer todos los detalles.",
+      "source": "Vozpopuli",
+      "category": "Reformas",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNR0RtWnpyazhLY3ZlS2pnSmNUUG81VmNkbTc1SW85X0tKT2hwaTc2ZjhyVW9tT3AtWmlicndPSkxXZU5FR3Uzbnh0ZHFCNUJhczNXV05QNW9sYUNuTEtWemJJbWR2ZjZGZ1IyTkZtZVVJVFZBTGQ0ejBIZjIxTHdoYk9Na0wtaGV1WGdXNURjbUt1NlozT3BoclplRk5rclJCMklBRlhHN1pfMDQ4VEcyS1k2WHBCRlpVOTJhbXZMdHFaTjRENXdaNWxIT3ZvSzVyTkxtS3E5RUQ5RFM1aHo0eTJqUDcyQzJBcHlrWlhRVdIB9AFBVV95cUxQSE9HQ1VHLVhiWUpqNHZJZ2tFbGo5SDc4ZnZRY1RaRkRucmM0M0tuVlJGQlJ0UUFnTnNLVjZUa3NaOGFndDh2U0paWVA0MEdDUWVhVlBTcGRQMldiSkhJVHRta01nSHRJSkVyUDdKM0hFeWZhZFRoaTh1TFpvS1g4dFBGb1owX2lRbFh1UXNKRVFGU2gzQWdFZ0pBRkVfTVZLMWx6dDl1eVdpQzZlZExwSF9lRVBxQlM2Uzg1dHh0TWJyTllvSWZiVjlpLUloX01ycG5wTW85Z2Q3Mms5ZHRYU3NiYl8tb0dVMmUtLUcxeDA0ZmRD?oc=5",
+      "image_url": "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1400&q=80",
+      "published_at": "2026-12-13T07:50:00Z",
+      "published_date": "2026-12-13",
+      "featured": false
+    },
+    {
+      "id": "9ae2e5766f3a1b93",
+      "title": "Tipos de interés hipotecarios en España (3,00%) vs Europa · BCE oficial",
+      "summary": "Actualidad sobre hipotecas publicada por Euribor.com.es. Consulta la noticia completa para conocer todos los detalles.",
+      "source": "Euribor.com.es",
+      "category": "Hipotecas",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6QTBCY181S2F1RFFEV1p6MkdORzJJV2d5ek5hYTE1SVhGa0lBSjUyTEQ1aU1UOFZUVlBBcUo1elBvekRaQUhOZ3FWYzdhRy1Vc3NxSTMxdjlQMU9HaVNz?oc=5",
+      "image_url": "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1400&q=80",
+      "published_at": "2026-12-13T06:30:19Z",
+      "published_date": "2026-12-13",
+      "featured": false
+    },
+    {
+      "id": "b29536a2893acf00",
+      "title": "La hipoteca vuelve a quitar el sueño a los propietarios: uno de cada tres tiene problemas para pagarla y el 66% recorta gastos para hacerlo",
+      "summary": "Actualidad sobre hipotecas publicada por Infobae. Consulta la noticia completa para conocer todos los detalles.",
+      "source": "Infobae",
+      "category": "Hipotecas",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNUnp4QjZFOWhBZGlDTTAyaEczbU1pWDFROUtjTDlMNmtNRmRWSkw2anpLUDllQVlvVW5hWTBndVRlTGVVUUZxb3hDeW14WUp3eHlGdlhYUmlJSXFtWk1ZeFJGcjJKanRJYjJqbGpmd3pNX3FqVlJzbmxubHVIX0RjRFVJTWVJeDA1N2NKa2Zvd0w0WTB2N2RJNzRxTG0wRU5mU1Y5eER6MkZnSGtsWXM5NS12VGlXcWtOblU4T0JsWWtmamp6eFJ1NTB4X3RhbG5ZWnBxY2p5c3N3YnRaZEVrZGROYTNWT2RKeWN6am5ZNHFTVTlHanpjcXhYRlpDU0pNSURNM3JORzNtRy1E0gGnAkFVX3lxTE1RMmJNLTlqczBYN0xYd2FVMjBINTJlU1dRZldnN2J1MmlJSjBjTEhwcTU5aFEtVDR2QjctREVPVklWcTQ1WjNTOG1FSkM1RnMwanFSMUZkejhhSEFneGYwMGpxdFdLSEtNbUMzUFlhWlJCOGlJT05JWE9FV2xRV1pLeVphak9vWmFJZFNnTmtIX0Vfci01QkxxTVp2eHBiaGhGd3ZxV0h6WmhBSWF5eDNubzJ3RFJzdURFX21HOF9XRi1rQzBTRmhvcTlnbzVza2VyZUhkcjV0bk9DTDd1bFJCZ3J3bVhIc1pfX1R5MTlLeGFVUWFUYlZDYTJmQ1A0cEtXLWFmN05Ua3NPUlFrRldHZXl0em5XV1RuNkNtWjVJb0RoZ3RSU1E?oc=5",
+      "image_url": "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1400&q=80",
+      "published_at": "2026-12-13T06:00:00Z",
+      "published_date": "2026-12-13",
+      "featured": false
+    },
+    {
+      "id": "4e665e1a09671291",
+      "title": "Montse, experta en hipotecas: \"Si compras solo, tu capacidad de pago es de 300 euros por cada 1.000 netos que cobres\"",
+      "summary": "Actualidad sobre hipotecas publicada por El Español. Consulta la noticia completa para conocer todos los detalles.",
+      "source": "El Español",
+      "category": "Hipotecas",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdE1RUFh3d2owSWJPaHAzRTh0SGVDRlloam5QVTlWak1rRkZzMnZnb3BzanJZR0VJSEozUXJOUlQ0MVNIRUFWSTdlZHVTY25wakRCR2haTFJoLW81d1dxQkVsUTN6R25IZFlTeWRNX202VEtBZUtuMWJmdzhuYWxXQTh0dHFFNzRkMmMxa3dYd1dBOG80c0RiZ0VjT2g4WmZRN1RxUmdoQ1FSSUZDcDBLVWxHRUNMYjV0cjlPNHRtVTJTWHlJbk9NM1NZWkYwRWJyNHRDbzROdW1VclNE0gHiAUFVX3lxTE00b0VKMEFfU0ZBbGVfeXRYM1FwaldWbnVLcnZ4aFdxaDFLbXhhYzdUcl9GSS1RMmZLOWw2UUxQRUVvd3VYel9yV3BuTFliWkpDRHB0WUQ4R3EwTU9zNXRuOFZ4TEJkTDRfbFZuY0V5TTR6Q1VpX0hqSDZMNzlKbmRscDhSQ3YxZ1JFS2NPQTdSN3d5SWxvcy1XVVVON3l6cUhlY3c1SzVHNnVKd0tjV0N0M2VuUE5rY2NseGxPOFg5TmZCd285T21NaS01amtkWE1ISDIwNFp3aXZxbXpZMXJsUlE?oc=5",
+      "image_url": "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1400&q=80",
+      "published_at": "2026-12-13T05:30:00Z",
+      "published_date": "2026-12-13",
+      "featured": false
+    },
+    {
+      "id": "16553a2dbb77cad8",
+      "title": "La difícil misión de cambiar los pisos turísticos al alquiler residencial: “Con una casa gano más que mi hermano con dos”",
+      "summary": "Actualidad sobre mercado publicada por EL PAÍS. Consulta la noticia completa para conocer todos los detalles.",
+      "source": "EL PAÍS",
+      "category": "Mercado",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOR3ZZb2JDaE9qR2o1T0xLblYtWi1JY0ZZMHUzRlFkdkp2UHdSb2xKR1huMG9fRG0xNV9CcHQyTzFUU3htRVJ2STM5OFBFS25YbXBVMEVsMVZJWncxOUx2VXJOOEpzbFRLQ20wU2tuQmtyUFQ5NGZqZzBXVy1XY3NBRWhzdlYwc3R2bjBlZzY1TEhjcDBNLXMwQjBUanNLWU53aFZDZXJZZzRpbjhuR3QyMXllUUVJRjdTRXJMYWszcVFjZlBxTU9mc0ptSGdZNlkwMUZMYkx3dlRiUWxzY09MN1c1dHhnQWlSMTNuVTlzNVBYeTR20gGIAkFVX3lxTFBLZ1RnV0tTYTZYNnYxRmJENk1fV0lrWjMwamtTMnBYUTF2aEgxb0J1T2prTnZiOHpPcGtDNV8td1pjeVJ3RW9RNWFpdkJfRE1VaWV6MUhDOW85aGpCbGt4bXg0UC1ldFVER2l6Z0VDbndNdFk1WVlCR1JOSzcxaXBiUGNsTFpuUzFnLTFwdmFPNDFLM20wVE0wbDdMQTZIaUItMVU4c1FfM3JJaVRGaXpGRThHUmN4LTJBZ01fMlJoS2pvcGRyWXBFbVBpc0hNZHdpeDB0U2k0cTlNWU9fQ1plcTdpM3BqbnZOQWswUjdhdzBObm9WY0dkRWZJQU5sX0YwU1UzNVdXbg?oc=5",
+      "image_url": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1400&q=80",
+      "published_at": "2026-12-13T04:30:01Z",
+      "published_date": "2026-12-13",
+      "featured": false
+    },
+    {
+      "id": "fa8ec3dd69ea1d9e",
+      "title": "De alicatados a grandes obras: el salto en 40 años de los Gómez Crespo",
+      "summary": "Actualidad sobre reformas publicada por La Voz de Galicia. Consulta la noticia completa para conocer todos los detalles.",
+      "source": "La Voz de Galicia",
+      "category": "Reformas",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNTGNSTHRTdzI0SWxkS3l2U1pKdGxzZUllNklrN0NBWlVHbmNadTBBWHVjVkszUl9jcHp3MktwbkJsb2NJeTJVaWd3V1FGQjV4ZDRlek9DbjJ3YW9iMVdlVko0QWVEWXNMMHV5N0Y0V2d3UDIzUGhFY0tnUWhVRURMNjBYU0lmWE5jMUNITHdVWFh4WlFHZ1N6cmZtZ0JNY0tETVpqTVlwbUJja215TU1INXBad21oWndIaWs4SktRbWZvRC1WbWZXVTVuT2toSUJiaXVFUFFVZDVseVljMndSM0U2QWVVY0tQazduLURONGcwRFE?oc=5",
+      "image_url": "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1400&q=80",
+      "published_at": "2026-12-13T04:01:33Z",
+      "published_date": "2026-12-13",
+      "featured": false
+    },
+    {
+      "id": "462cb3d6a2f30b5c",
+      "title": "Un millar de hipotecas en nueve meses, dato récord desde 2012",
+      "summary": "Actualidad sobre hipotecas publicada por Diario de Ávila. Consulta la noticia completa para conocer todos los detalles.",
+      "source": "Diario de Ávila",
+      "category": "Hipotecas",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeThVTjBXWWgxVTFkMW52RVpka2lKcnozX1BwRnl0SHA4bVpXRmdFSjZKYzZnOTBlbFJ5R2x6dExNT2lRT0JUZGJWU1JOcDRrb1NyM3FzSmxKMGQyNlBiZWRRVUlwbmFOcXBWZ2JSUE5wQjNxSUY5MU15N0M1akZJT2dQLVIyYkRxZDBUWDJpZTdVclBxVEJUc01fOWtGdW5TMUtSQzI3Z3VuVWRKOHVLYklEeUFoX01YaWFsdEQ5VThkME1mdkIzcjAyZnFLcV9yNEZTMW9SeEU?oc=5",
+      "image_url": "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1400&q=80",
+      "published_at": "2026-12-13T04:00:00Z",
+      "published_date": "2026-12-13",
+      "featured": false
+    },
+    {
+      "id": "a5f9e65f01f3b07e",
+      "title": "Los inversores y los jóvenes aplazan la compra de vivienda a 2027 a la espera de los cambios fiscales y legales de PP y Vox",
+      "summary": "Actualidad sobre normativa publicada por El Español. Consulta la noticia completa para conocer todos los detalles.",
+      "source": "El Español",
+      "category": "Normativa",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOQUk5YlNCY2FJYVEyNmM1OW5qcjZjeHFycHV0MHpSdENGTm9rWGwtNUNzMkN4Nm12WXhVa2NNWjc1aDVVQzU4RmhGYzlwVE13MHZ0MkQwM3FtNTNaUWRnNG5Vd2tjQ3BkMUEtbktaRjEtM0Q1UVdheXV1bENtTlZvZWhWWUZxQUI5NGptQVZkLXdWb1ZLVU1HVVlHWmpEblQ1b1VFWWFlRUI3UlA0dm5pamQyQVQyZkRUTWlGMUN4a2J0b05ZeGZDNHhZWkdfOG5Ddkw1YUpJQS1BcVVodGNHTUk4Z25qWnJfZGUzVXRoTHBWYVgzUEktbjA5cmR1QdIBgwJBVV95cUxPZi1lSXdzVjdKSzU1S3kwOEltSW5DV1ZBUVJkU25CeEVfaXhIMElzcVdwSF9OMDExczZxS2d6VUVkUE4zZERuMDRRSkRrZVdwR1ROeVo2al9rcXBHLTZmM3VFWUxiS0E5WEJkS0hMQ3Y4aHZkNDZWbXZtNWh3Mk8wSlNfUDI4cEdkbEFPUFVHTjgydjJwVzhKMFJyRC1VM0ZPWVpKZVNnbE5uSFRPODZ5eHprdW1SSE91Wk84ejJTV09LbVlib0tXcGdzZDNBb3UwSG1laHdvVTd2NUhFQlUzLWktX2puT2ppdFcxVE9DdW5hWm9PUmRZZVRJd29ZR0pZRkRB?oc=5",
+      "image_url": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1400&q=80",
+      "published_at": "2026-12-13T04:00:00Z",
+      "published_date": "2026-12-13",
+      "featured": false
+    },
+    {
+      "id": "5fe271c12447b808",
+      "title": "Crece el interés por comprar casa con el premio de la Lotería de Navidad: uno de cada tres jóvenes lo destinaría a su primera vivienda",
+      "summary": "Actualidad sobre hipotecas publicada por La Razón. Consulta la noticia completa para conocer todos los detalles.",
+      "source": "La Razón",
+      "category": "Hipotecas",
+      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPbG0zN0dXcnlnUVlyWG5sVmR0bFNvb1Y4WnVuN1ZkVEU4S05uSXlYWkNsR0hsNkdXUVBIbGMxeUFWMUxuMVpTN3BoOFNrY1FyM05qaGo3WVF2ck43QTBCajRZM0ExWW1Tb3ZlVkNTT0JCd2JGV214ZExBRC1ZZlFfaGtlcmRwOXpKZXVsMnh4X1FUOTg0b3NmSXBaNk1PUXB4b1hybm55M0t1Slc0bVktVEo4dElOLTYwdW54Z01BaUFOUzlDUHlpdl9KMjlIdll6ZWFBRmgzTDZlOHZMX1VxUnBEUUFEekUxWVRJXy1LT01GZVNZY04yTFFqbXE1alJzbFNGWWtqSmJCeEVidXJMVFhVWTNOR2l0cUg2YlJjZmRSMGRqSEV6NFNLc9IBvwJBVV95cUxQQUhmUE9Wb0pmUlZjYXZ3T0lYNlYxQmhIcm45WU1YTXVLVXdjOHVHX1ZwdU5FbHN0T3FXUnAtYjdvNXlxM2NjbXJJLW80bkNZWV9HOW5UT2FZOXF0TFFFRDllbFU5YThjY3JLTHg1WlY0WGtEenlQM3F5aURpejZIQlhuY0VzWjVCM0dpMHE1UFFkZTVpeThWWUxlT0txdHY0NDJQbXJxZVVBVjJ1c3c1ZTJCNkUwMVh6eEwySnpjclpFVnVEY0VkYzZpZGQ0UmRDZnNac251SjQ5eWtYUzI5U1d5UUQ2aTROdjMtVnhWQVptNVJOUFpmTVFTN29oRi1WdmRTb1ZmRXktalY2dDVneHZJTm5NVXZnYkVpam1TMU5raUdfamtYSEt4OGNETmpvUnNZM3NFTTI2cnV4cWpj?oc=5",
+      "image_url": "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1400&q=80",
+      "published_at": "2026-12-13T02:00:20Z",
+      "published_date": "2026-12-13",
+      "featured": false
+    },
     {
       "id": "6964aa7de9888fba",
       "title": "Tres arquitectos coinciden sobre la rehabilitación de edificios: \"Lo más sostenible que se puede hacer es no construir o, al menos, construir menos\"",
@@ -19,7 +163,7 @@
       "image_url": "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1400&q=80",
       "published_at": "2026-12-12T20:30:00Z",
       "published_date": "2026-12-12",
-      "featured": true
+      "featured": false
     },
     {
       "id": "ef66df08f36b9ad3",
@@ -30,30 +174,6 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNEF2QThZdkMxa1VCbFZMWXNac0RleEd0c1JrdmJZYmk1cWVDMHk0UGlocFF6a1I4QWxWUDkyT3JVWUlVblA3X0Q4Vk4xb3BTWjJBVk0tUE9vcUNDeTR0MnVHVnJ6cG5IRVZ0SERXWEctMWUzMWRjcEwxVFY0bWJHYmRYblRWaE5BRHRxNDlkdmQwNDhmeU9ubWdWTTRxeGFUODMyeEJYWTbSAagBQVVfeXFMTTRBdkE4WXZDMWtVQmxWTFlzWnNEZXhHdHNSa3ZiWWJpNXFlQzB5NFBpaHBRemtSOEFsVlA5Mk9yVVlJVW5QN19EOFZOMW9wU1oyQVZNLVBPb3FDQ3k0dDJ1R1ZyenBuSEVWdEhEV1hHLTFlMzFkY3BMMVRWNG1iR2JkWG5UVmhOQUR0cTQ5ZHZkMDQ4ZnlPbm1nVk00cXhhVDgzMnhCWFk2?oc=5",
       "image_url": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1400&q=80",
       "published_at": "2026-12-12T18:15:00Z",
-      "published_date": "2026-12-12",
-      "featured": false
-    },
-    {
-      "id": "0900b8557e6d05c4",
-      "title": "🏠 Las hipotecas aumentan en España un 2 % según el @es_INE, mientras que en Aragón bajan un 5 %. 📈 En todos los casos el importe medio sigue subiendo por el encarecimiento de la vivienda.",
-      "summary": "Actualidad sobre hipotecas publicada por Instagram. Consulta la noticia completa para conocer todos los detalles.",
-      "source": "Instagram",
-      "category": "Hipotecas",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE95QjJnSXU5alVzM3d4YXlKdFVuVWZ6M0FPeFp1Zm82SG1BbF90azR6NGtxWUduZXVubkJhb25oTXJZQVBCOXpWRHBFMEVKMDIyUUxPYTdn?oc=5",
-      "image_url": "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1400&q=80",
-      "published_at": "2026-12-12T14:06:22Z",
-      "published_date": "2026-12-12",
-      "featured": false
-    },
-    {
-      "id": "760888c3bc075c43",
-      "title": "Mercados, Energía y Macro España hoy · Euríbor, Petróleo, Luz, Oro, IBEX e IPC",
-      "summary": "Actualidad sobre hipotecas publicada por Euribor.com.es. Consulta la noticia completa para conocer todos los detalles.",
-      "source": "Euribor.com.es",
-      "category": "Hipotecas",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0xdGlWUnpsblJQSGRLSnJYQ1ZIS2U2SlhVcG91YXhnVnFJZzRDTlJzN0E5OXhkWHZ6TTdLVUZQMHdpRjlvMzZ4STdrMUc?oc=5",
-      "image_url": "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1400&q=80",
-      "published_at": "2026-12-12T13:06:59Z",
       "published_date": "2026-12-12",
       "featured": false
     },
@@ -82,30 +202,6 @@
       "featured": false
     },
     {
-      "id": "424e65256ea98534",
-      "title": "Hipotecas al alza: la mayoría de los compradores necesita financiación para acceder a una vivienda",
-      "summary": "Actualidad sobre hipotecas publicada por Aragón Play. Consulta la noticia completa para conocer todos los detalles.",
-      "source": "Aragón Play",
-      "category": "Hipotecas",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbl8tajc2b2FBQTdaRU02dU9DR3Eyb0RoZTFLa3A0amhuQzc1LVJrNVhzY1ZGTTBxYm5BTnlvRF90Z29wczVzQW5uZnpoNEZqekhVRks0eGRNQUQ4NW5EREotOVdOd2NGc0RaanJEMlhkZ2xudXBaWTVBb2tad2NNSDhud1pZLTV1MnlzN1k2b0d2d1B4SnpOREZ2cGZKeHhueTkyUGFvdXZkOHVvclZYVjB1VWxCVWgzREFyT0xZX0c0b0VQY1hz?oc=5",
-      "image_url": "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1400&q=80",
-      "published_at": "2026-12-12T09:09:07Z",
-      "published_date": "2026-12-12",
-      "featured": false
-    },
-    {
-      "id": "1838c111577c8b78",
-      "title": "Inversión inmobiliaria 2026: Hausera mueve 84,8 millones y ya devuelve 22,3 a sus inversores",
-      "summary": "Actualidad sobre inversión publicada por Qué.es. Consulta la noticia completa para conocer todos los detalles.",
-      "source": "Qué.es",
-      "category": "Inversión",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5HU3owY1ltQndLRmZieXNKc2QtOUhSRlFsLU1icFVPMUc1aDRvbDJETmxyN1AwUlREUWFpZ21VYVZ1dHdaOGhVamNSeFVzaU5ic3hnRlJObmV5MDBIa09kNEFDQ2NtMjdleTZGT1NhQlhKaV84?oc=5",
-      "image_url": "https://images.unsplash.com/photo-1554469384-e58fac16e23a?auto=format&fit=crop&w=1400&q=80",
-      "published_at": "2026-12-12T08:23:05Z",
-      "published_date": "2026-12-12",
-      "featured": false
-    },
-    {
       "id": "eb9346cd62cdbe73",
       "title": "Los inquilinos estrenan este invierno un nuevo derecho que les permite descontar del alquiler el coste de reparar la calefacción si el casero no responde a su solicitud de arreglarla en 15 días",
       "summary": "Actualidad sobre normativa publicada por Noticias Trabajo. Consulta la noticia completa para conocer todos los detalles.",
@@ -130,54 +226,6 @@
       "featured": false
     },
     {
-      "id": "f117ac15fdf33296",
-      "title": "Los registradores piden al ICO cubrir la parte de la casa que la banca no financia a los jóvenes y que cobre al saldar la hipoteca",
-      "summary": "Actualidad sobre hipotecas publicada por El Español. Consulta la noticia completa para conocer todos los detalles.",
-      "source": "El Español",
-      "category": "Hipotecas",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNSEJOMHE5Tnc4RFpZMUhfb3ZJbUZLOUlXMVFSZXpHZ3dBYXRBeGZoTnpZSFltbFYtamUxNE85RlJuWi1hTkJBdzVvam9xbXZtdDdzcjdILXlGbGkzY00waTRQdlI2blFYSDFhOE9MNWhtYTJhbWFJRXlFaE5NTzV5Z1lJLWVoSkJDQy00Qk13YkUwMmdvTU1CckdueHdEX0JRajJoLXJmYW1JWmpGNTBJc243TTg4VUtCMEhmUGpOWmRsRk5kMk90Q3ZFQ1ZxTzRGNi1MMGtDY0pvUzR6bHl1Ni1HUUxCcllNaXJZN3piZGotVEFyN2pBQm9fOUJEMXAzZzRlVDJDdTfSAY4CQVVfeXFMTWJoTk5XN3IzQS1mQ2RqZU9TdmM2OVVVYVQ1eEtmMjdpcS1fMVRWUUFDUVBxUGVzbG5WbHFlTm5lSlIxUHl4dHpXMGVMb2w5eG5ydmZqZTZfLXdWSzY0d2RsZlgwNFgtOFpYa0UwVjlya1o5ekVUWGJwakxWVkFDT1ByN0E2LTBJVHJlSHp1VnpQS1h4UFdUU09Ub0tQeUNNRzdKWVJnSzdnYlJMaFlSOWFYcElES09CVFJDVk0tcEVsVG5pem1zdmMwbkd0QnFfLXYwRU9sYWx4VE51a2U3NW03OTVMNWt6QlV1aUhGVWpuakF6WWV0UGRyY3BadGRaeld0S3lPT29jNkJfWjBn?oc=5",
-      "image_url": "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1400&q=80",
-      "published_at": "2026-12-12T04:00:00Z",
-      "published_date": "2026-12-12",
-      "featured": false
-    },
-    {
-      "id": "42bffb5719f9feef",
-      "title": "La falta de mano de obra empuja los salarios y tira de los costes en la construcción",
-      "summary": "Actualidad sobre reformas publicada por Vozpopuli. Consulta la noticia completa para conocer todos los detalles.",
-      "source": "Vozpopuli",
-      "category": "Reformas",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNmZKZkdZRTZZc2ttYy1wVFo5UldFMnpQTnNKUWpXcDU0S1h4S0ViTFRUalVndDA4RlQ5R0RoVGJCbWxSYXNGVFBhZkhGdTVwb1lnY25MSWZ4aHVFM0lkelJSUzdlRWZ3cE8xM0hDWUMxRHlPS1VfUG1VcGRtZDFjTFlQX2swUG9CUnVfV1dYcE5BY1dKODR5ekZoM0d0WGpyMUxVdi1YbG1VTnFaYV9BSFdVUmFKUW1FTy1aVWo5VTEtaTJxTVJodVlBN1NEaTY3aHRr0gHYAUFVX3lxTE1neFVmZllOeGdzQS1hUjN5X19NSXJvc3pLRmo3UXBXQVFLQ0xINndKZkNVOHo5dERxN3lKRmhBMW1yXzVFT2RoU0hnN3VUaUtNQTkwamNGLU9EN011WGc3c1VfVHVBQnZ5eU5DQTlWdmo0aXB6M2xRdUhicW1adGRYVTBJVmxneFg5VW9uaXd2Tl9pczdtSnRYOHo1ZE5wVDFKSGgzTWVJR2staWdIQjBpWFZrel9KRXJkZzNyUzlyVF9MY0VFWlRtV3FMYlJLZF9LNUZ6ZHFTZA?oc=5",
-      "image_url": "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1400&q=80",
-      "published_at": "2026-12-12T03:45:00Z",
-      "published_date": "2026-12-12",
-      "featured": false
-    },
-    {
-      "id": "3c1168335b6776b0",
-      "title": "El Principado modifica las bases de las ayudas al alquiler: los nuevos requisitos que permitirán llegar a miles de hogares trabajadores",
-      "summary": "Actualidad sobre mercado publicada por La Nueva España. Consulta la noticia completa para conocer todos los detalles.",
-      "source": "La Nueva España",
-      "category": "Mercado",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa0w1ZmUwTjY3SjNjT2l2bEY2WmNwYlluZXRnR2NyNzdkUmpjSHdzanVFaDRSX1poekREbnVvLUdLdlZOTzg1YzYtR013VFM2THJjWW1FeUE4TTBDbGNPbW5yVkNMcF9jemZzTWxRT0lRM1U2cjFCMFRiVUo0QUpkbGl5TTNfUmZ6azQyYnFGbU9fSEd6bnRaRDl6Y9IBoAFBVV95cUxPRXNPNDlZU0hnTC1nVTNoeUFvazh0YTJYMXkxZHlubktGWFFLM296MVVMVFktUHBWMTVaX2VhN1dMMzZoZWZVT1hCeHNlcWZrMkJmeWNuMWZ5VjFkYWh2cmNvRHc0ckhNbzg1WkJtb0Q3TWRqVjk0SlRpNHNKbE5pTkU1UldKMGtOUlZ3WlhyeXZFU016aEpCTy1OS0QydWlB?oc=5",
-      "image_url": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1400&q=80",
-      "published_at": "2026-12-12T03:00:28Z",
-      "published_date": "2026-12-12",
-      "featured": false
-    },
-    {
-      "id": "a5987ab205949e38",
-      "title": "Deutsche AM lanza Trajano II para promover 2.500 viviendas de alquiler asequible",
-      "summary": "Actualidad sobre mercado publicada por Observatorio Inmobiliario. Consulta la noticia completa para conocer todos los detalles.",
-      "source": "Observatorio Inmobiliario",
-      "category": "Mercado",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZXBsRjlkMDNCdUw2RFRaQWkyVl91M21IQndBWGN2OFR4N2VqVXEzeWxvNHF5U295T0s3RVM4bllpNmd2RUpMWFpSbEQ4QzUtOGFsaFRHdXROZS1Pa3VZMm5JREtYQ3YtSzlJc2FTZGg2YUFLeDA2c3F4R0dTVllHWVFPckNrcl91R1lBcHZ1T1JvUS1jZGxCUW1pV0lYeEcwZGRwRUpwSTZWT3NIYWRtekR3NXlpUndoeVUyZnJiSmZhaFFRbTFIX0lIV0JWSDVKYUNZ?oc=5",
-      "image_url": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1400&q=80",
-      "published_at": "2026-12-12T00:43:52Z",
-      "published_date": "2026-12-12",
-      "featured": false
-    },
-    {
       "id": "7a61715f68ae4073",
       "title": "España ya es el cuarto mercado europeo: la inversión inmobiliaria capta 19.000 millones",
       "summary": "Actualidad sobre inversión publicada por MONCLOA.COM. Consulta la noticia completa para conocer todos los detalles.",
@@ -186,66 +234,6 @@
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNamxkN1hvZXRjalNtTWMzSmo5NnVVaVMtaEVrUUw1ZngwTU1CWnJZUHg3OWZYU2dTc2tKQW5HWG5qYllNVTVXWlRJUGxYSTBDUVFYNnh5TFBnMXZfUWstTVA4RzNVa2pVRXNldUdWeTJGMzg0WUdrOFVSbHFNajZ3Wm9ibXN1aXYzZnh3V2Z6Qzg1QQ?oc=5",
       "image_url": "https://images.unsplash.com/photo-1554469384-e58fac16e23a?auto=format&fit=crop&w=1400&q=80",
       "published_at": "2026-12-11T17:41:47Z",
-      "published_date": "2026-12-11",
-      "featured": false
-    },
-    {
-      "id": "35fde36fa7a535f0",
-      "title": "Néstor, experto en reformas: \"Una reforma de un piso estándar de 85 m² cuesta entre 52.000 y 65.000 €\"",
-      "summary": "Actualidad sobre reformas publicada por El Español. Consulta la noticia completa para conocer todos los detalles.",
-      "source": "El Español",
-      "category": "Reformas",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaUJUZEdRLTZBUXhDeG1QMnZmTzJxcTcxVFh3QnA2QmJ0c05UWjRLbkRMb2laVEtEZmxXdUtvUUMwdXAyUDFrUU5qZjZ0VzhRd29JZzlHUDVodlVLbU1YUnZzamtfV3dfM1g5ajRGTG92cWFHVExQU3lObXc4MVRsdkRlN19fb0JaeWhtakFxUk01VTVpckYxeUdpeDNSczdNUU1nczR1VnRvWDRDd01nSWcwLWpNQVpmcjcyeHdUd0h3UdIBxwFBVV95cUxOelFXRTVkX2FxX3pkbk5qRXBxYTZvdjliNzF3YmY0dWFCVG42ZXluUWRrVzM3eWlCRmFmRE9reDBmalV4M0xZdlFsVi1xc3ZUdXg3VjBZQWxFZ1cwMmszTXZ5em9yMHluU1o0TUd2NnZjOUlaWndZTmYtWjR3T25uRmZrdEJ4bDI5QnkzMWtnTVc4TnY3b0J6d2M0akRQTm94YW1nRGZkcDhTekx4UkdXYnR3RnJIdkdPbHcwY3ppd3FJZWF5S2dr?oc=5",
-      "image_url": "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1400&q=80",
-      "published_at": "2026-12-11T16:12:26Z",
-      "published_date": "2026-12-11",
-      "featured": false
-    },
-    {
-      "id": "25f00f9c611f470a",
-      "title": "PP y Vox preparan un giro radical para 2027: derogación de la ley de vivienda, desalojos en 48 horas, fin de los topes al alquiler y más cambios pendientes",
-      "summary": "Actualidad sobre normativa publicada por La Provincia. Consulta la noticia completa para conocer todos los detalles.",
-      "source": "La Provincia",
-      "category": "Normativa",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTlFQcmFCd0M5UllvcDc0SkdmQ2h4dnBVYjYzTloxdkE5aUpuUDBtb3hVTjcyRGtLS2MxMXZPSnRVUUV5SU5pbVJsd0JxRjZEeG1VbG90dUJwNUI5bTN4TnE5bURaZFNpc3lRWUc0ZnZrUHhPdTVFYzJrTUU2V1p6ZlpGOFdpTTlUN1FQY0VCRHF2RXg0eGJZNTdWTG9pZENOZDhuSENGQXdscVnSAbABQVVfeXFMTWdTVkkzakxvaTc3c2xCWWpFM3pnY1BJb1JfaGVmcDBtRTM5OWFzVTZudlNyMGs3X1luNFhWR3A2eUo0dHAtNFRLblh4VWF0cjIyanF5Y0RCNU8zeThqNmN2UDZndk42a0tIb3RMd3dLS0R4YllaNGhqV3N0OE03Z21TSC1EcENtakFJOElzM0M3YWg3TjVNQWpmNWd6MVV0YktFcUNoQTdxOVoyTHMtT0Q?oc=5",
-      "image_url": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1400&q=80",
-      "published_at": "2026-12-11T15:09:28Z",
-      "published_date": "2026-12-11",
-      "featured": false
-    },
-    {
-      "id": "4ef0fa890291b7fb",
-      "title": "Por disposición del Código Civil, los propietarios podrán reclamar una indemnización si las obras del vecino provocan daños en su vivienda",
-      "summary": "Actualidad sobre reformas publicada por El Cronista. Consulta la noticia completa para conocer todos los detalles.",
-      "source": "El Cronista",
-      "category": "Reformas",
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOMkpFbHplTU9PbWhjNmxLaktHa3l2dnVEZENHS2hfaExPV0RlQ21jTGhmV1JvTlI2UThKRGd5SE5BTnZRWlh0cTc3eno4X1VCVzFnZWpkeVNYOE9XOUNNeFdrSTlVdzJRdzF6R3d4TWJsWWVlMTU5SWJQd19JdURRN0pDQ3Mtek5MSk9tZENGOUltaW4wejNnX0xsTGF0MEJqT3I1VVotdWllSlJOUy1ib1lLWnQwelc4NnhKaHhXU01pRzQ2SVB0Z1duaFhoWUJaOXczN0FoQUJPLTZBckxRcVVveVBzRHkzaDUzUTVmTGs1TjAxYkd6VjJYU0NySkluZGx2OWhOTm5mZDZYVV9PRTRB0gGsAkFVX3lxTFBOa09MUm51S20tcEQ3VEduUHZzSGZkN21CUmhEM0xIT3d4WlE5bHdFbUhFOUtHa1hSNFB4VjBiXzR5RVR4OXVSbE9MODh3cFFIMEhXMjl6a0kyZzNMWURGYk91dzJfM1pweUczOXdSclFGZU1LaGd5b2ZXN05tSWNnMGJoMFdtTVBlT0lwc19MMGdsYzVaNnR2a3FLd0xhbW9ZRlBQdTFCYWVLMEtZcUR2aEp4cGM3OHI2UjNvSE1TU3pmeFM1SW5lNVlEVnB5ZnJRWjFiel9DV3RSZ01GWFZXYkRfekhpejduVDQ2X09XOWFZTkU1UFdPRE9xOVo3S2dEbDZzSVF5Z2dkZXNiVk03X3EyTUU4djAyUFhWb0VUQkpPQ2lXaEJTZ29jTw?oc=5",
-      "image_url": "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1400&q=80",
-      "published_at": "2026-12-11T15:06:13Z",
-      "published_date": "2026-12-11",
-      "featured": false
-    },
-    {
-      "id": "a246cdcef86f39f6",
-      "title": "Más de 70 economistas coinciden en otra subida de tipos del BCE: el 3% gana fuerza para 2027 y amenaza con encarecer aún más las hipotecas",
-      "summary": "Actualidad sobre hipotecas publicada por Líder Actual. Consulta la noticia completa para conocer todos los detalles.",
-      "source": "Líder Actual",
-      "category": "Hipotecas",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNT1Y5ajNfRk5XZjVRRDhtODhHZWlsZVIzeUVWSDhGYTRmQmlkaTZaY1ZXYm9XZzNwUGVJblJsY2diTG5LaGI5eDhKb0lWcklUYldhV3lqcVdVdWVNWVpHc3RhSVF3end3SkZMVkc0aF8tbzFscHRlUk03LU5hSUZBUzJMYlRsQlVVa0FTWDg0TXdveTRsQlMxUXlpQTkzb2RhSzlMSWg1bHFqcVQxcUpjYnFwdVh3d2M5X1hCa2pyMlN0RWs0NzJQQVY5VE9ncXdhQVVvcEk1S3JVV0pvTUVxaG53c3Y2bHQ4Zm5JNUdWeVBWOXhvX2NNWXk1dXI1UGNOMklkdmpnSjRQQQ?oc=5",
-      "image_url": "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1400&q=80",
-      "published_at": "2026-12-11T15:00:00Z",
-      "published_date": "2026-12-11",
-      "featured": false
-    },
-    {
-      "id": "f54ea6624ad9c26a",
-      "title": "Las medidas que afectan a caseros e inquilinos tras la aprobación del ‘Decreto Maricarmen’: los propietarios pagarán más, hasta dos años de prórroga en el contrato y límites en el precio del alquiler",
-      "summary": "Actualidad sobre normativa publicada por Vozpopuli. Consulta la noticia completa para conocer todos los detalles.",
-      "source": "Vozpopuli",
-      "category": "Normativa",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPN0E4Q0ljYnoxMXZBTnpQQzdzbm1rRFNKdUxGRGZiV2xpWTdYeHJxOTJmWXJTMEhYcHIzdzNLdjZlTE5NZTV6YUVaOE5vNEN1OTZFWmpfM2xWeFhkR0ZWdXl6bWFGbXdrT3Jid3FSME83d050dWlIX193bG1wWGxXRl9vTV9WSHhEd0R4aGlycE9LUkg0NVBWd3N3VmNGMUFtczBUb1FLSWpNcmZXdTV2al9CdzM5eU85Mkk4bEh1WnFFUEVZQUMxclU2c1YwdlhqZTlEa09hSlZkb3I2RzdXUDlmWnAtV05CSG1YZ2RfMXR0R2ZGVUIw0gH8AUFVX3lxTE1kWEFyQVlsWUVtbThjWUhNQnJyR2doYXhGaGVsV2h3cVRlVWtoS0dhUmYyN1k5b1JFU05zeHp6YV9uYmJyYjVqSGJ1NXZyWldKSDU4bWNoZ3FOSjB6Z2FvOXh6V0g0V2ZfQWNyLWdnOEplR3Rkc0JwdzV0YW5jX3ZHYWh1TDVXODRub3V6M1R2NmZWNkRtSU94YVZKX3N2TUJyUVUtVDBCSjZHeXhPU19HYmRvT0xJNC1lRnY4a2M1SUtxMXludnluRm9Mb01ZVkpVUHRKVUV6LUxuVUJxdG9WRVVRc1V0Uk8zWkc1MzU5SXlxZHQ3MW9PUFdjZQ?oc=5",
-      "image_url": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1400&q=80",
-      "published_at": "2026-12-11T12:44:00Z",
       "published_date": "2026-12-11",
       "featured": false
     },
@@ -274,6 +262,18 @@
       "featured": false
     },
     {
+      "id": "3e68cfb4c112c429",
+      "title": "España se afianza como cuarto país europeo en inversión inmobiliaria",
+      "summary": "Actualidad sobre inversión publicada por gabinete asesor fernandez. Consulta la noticia completa para conocer todos los detalles.",
+      "source": "gabinete asesor fernandez",
+      "category": "Inversión",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcGs1R0YwaDJKOEJDd0VVdk1HOUZseFJjWFM3MGJMemF5T3NESG9ja2UyaUR2V3F0NjJ5ZlFJVU9YQ01BRlF5czI2aTNUOFJXYUJnb0tQaDR2UFI5XzhHZHpzc0xQNlZYWGgwczVuS2xxZWd2Ml93bzZNbVE4b0wyeUdMUUx4bUVnVDJPeDBkXzRlRXB4aDFMaTl0U0lJc1ZmYjRxOWNYdHpabmxHRWg1LUhTakE5YUozVHZyVWw3TUg?oc=5",
+      "image_url": "https://images.unsplash.com/photo-1554469384-e58fac16e23a?auto=format&fit=crop&w=1400&q=80",
+      "published_at": "2026-12-11T08:00:00Z",
+      "published_date": "2026-12-11",
+      "featured": false
+    },
+    {
       "id": "9567fbb83ee06b8c",
       "title": "La inversión inmobiliaria en España repunta un 14% y ya es el cuarto mercado europeo",
       "summary": "Actualidad sobre inversión publicada por Merca2.es. Consulta la noticia completa para conocer todos los detalles.",
@@ -283,18 +283,6 @@
       "image_url": "https://images.unsplash.com/photo-1554469384-e58fac16e23a?auto=format&fit=crop&w=1400&q=80",
       "published_at": "2026-12-11T07:42:04Z",
       "published_date": "2026-12-11",
-      "featured": false
-    },
-    {
-      "id": "af8801fbac6dd438",
-      "title": "16 Pisos y apartamentos de alquiler en Comarca de Betanzos",
-      "summary": "Actualidad sobre normativa publicada por Fotocasa. Consulta la noticia completa para conocer todos los detalles.",
-      "source": "Fotocasa",
-      "category": "Normativa",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcHZZM0lEZW5icGpPVTd6QXBRb29fUEF0N1Y2Uk9JSWdPT2VwTG9lSEZYcGFiSDM3VXBBWHdHbXRuUDJwMS1SVmtnZWw1NnRCd2JjUmd5SkV4R0tlWHJWT0ZaS0NWbmtxUFhpZ0hrcUdMeTdMT20ySXRzOGJEc0dIdm5jXzBGOS1mM3c?oc=5",
-      "image_url": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1400&q=80",
-      "published_at": "2026-12-10T15:23:48Z",
-      "published_date": "2026-12-10",
       "featured": false
     }
   ]
